@@ -1,5 +1,6 @@
 Hi, I'm Daniel (@ebubedan)
 IT Support | Aspiring Cloud Security Engineer | Technology Enthusiast
+
 I'm a technology enthusiast passionate about building, troubleshooting and understanding the systems that power our digital world.
 
 My technical journey started with frontend development, where I explored HTML, CSS and JavaScript to build interactive web experiences. I've since expanded my interests into IT support, computer networking, Linux, cloud computing and cybersecurity.
@@ -42,12 +43,14 @@ Git and GitHub
 Windows
 Linux
 Networking utilities
+
 🚀 What I'm Currently Learning
 Strengthening my understanding of computer networking and subnetting.
 Practising Linux commands and system administration.
 Exploring cloud engineering and infrastructure.
 Developing practical cybersecurity skills through hands-on labs.
 Understanding cloud security principles and threat detection.
+
 💻 Projects & Technical Documentation
 I use GitHub to showcase my projects, practical exercises and technical learning journey.
 
