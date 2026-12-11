@@ -77,6 +77,7 @@ If you're working on something interesting, I'd love to connect.
 📫 Let's Connect
 GitHub: @ebubedan
 Email: ebubedanielude@gmail.com
+
 My philosophy: Build. Troubleshoot. Secure. Document. Keep Growing.
 
-Every project is an opportunity to learn something ne
+Every project is an opportunity to learn something.
